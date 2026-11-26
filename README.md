@@ -2,8 +2,6 @@
 **Full Stack Developer · Builder · Lifelong Learner**  
 Guayaquil, Ecuador
 
-[ga99_buggi@hotmail.com](mailto:ga99_buggi@hotmail.com) · Open to opportunities
-
 > Code is like chess — every move must have purpose.
 
 ## About
