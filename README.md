@@ -1,28 +1,18 @@
-# Gabriel Campoverde
-**Full Stack Developer · Builder · Lifelong Learner**  
-Guayaquil, Ecuador
+![Gabriel Campoverde — I build ideas into software.](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:6D28D9&height=220&section=header&text=Gabriel%20Campoverde&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=I%20build%20ideas%20into%20software.&descSize=20&descAlignY=58)
 
-> Code is like chess — every move must have purpose.
+**Full Stack Developer** · Guayaquil, Ecuador
 
-## About
-I'm a Full Stack Developer who loves learning, building things, and turning ideas into reality.
+I love taking a rough idea and building it from scratch, from the first database table to the first click.
 
-I'm naturally curious and enjoy understanding how things work, experimenting with new ideas, and finding better ways to solve problems.
+> ♞ In code, as in chess, every move has a purpose.
 
-I believe great developers aren't defined by the technologies they know, but by their ability to learn, adapt, and create meaningful solutions.
+### What I build with
 
-## Tech Stack
-- **Backend:** NestJS, Node.js, .NET, C#, TypeScript
-- **Frontend:** Angular, Tailwind CSS
-- **Databases:** PostgreSQL, SQL Server, Prisma
-- **Tools:** Docker, Git, GitHub, Postman, Linux
+- **Backend** · NestJS, Node.js, .NET, C#, TypeScript
+- **Frontend** · Angular, Tailwind CSS
+- **Data** · PostgreSQL, SQL Server, Prisma
+- **Tools** · Docker, Git, GitHub, Postman, Linux
 
-## Interests
-Software Architecture · Distributed Systems · Problem Solving · Automation · Artificial Intelligence
+### What I'm exploring
 
-## Mindset
-I enjoy creating things from scratch, challenging myself, and continuously exploring new ways to build better software.
-
-Technology never stops evolving, and neither should I.
-
-**Always learning. Always building. Always improving.**
+Software architecture, distributed systems, automation, and AI.
